@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "这份开发指南涵盖使用 Google Gen AI SDK 集成 Gemini API，包括文本生成和多模态输入。它帮助开发者为特定用例确定合适的模型版本，并快速实现官方 API 调用，使构建由大语言模型驱动的应用更加容易。"
+}
